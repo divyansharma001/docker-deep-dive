@@ -9,3 +9,6 @@ app.get('/', (req, res)=>{
 app.listen(3000, ()=>{
     console.log("Server is runnning on 3000");
 })
+
+console.log("env variable");
+console.log(process.env.DATABASE_URL);
